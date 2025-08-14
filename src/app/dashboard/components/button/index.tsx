@@ -1,0 +1,18 @@
+"use client"
+
+import { useRouter } from "next/navigation";
+import { FiRefreshCcw } from "react-icons/fi";
+
+
+export function ButtonRefresh() {
+    const router = useRouter()
+
+    return(
+        <button className="bg-green-600 px-2 py-1 rounded cursor-pointer" onClick={ () => router.refresh() }>
+            <FiRefreshCcw size={24} color="#fff"/>
+        </button>
+    )
+
+    
+
+}
